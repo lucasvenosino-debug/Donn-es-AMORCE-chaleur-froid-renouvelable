@@ -1,0 +1,11 @@
+file_name,dataset_name,expected_units,source_ids,data_status,quality_rules
+heating_needs.csv,Besoins chauffage,kWh utiles/an; kWh utiles/m²/an; indicateurs spécifiques,SRC-AMORCE-2025;SRC-THBCE-2020,mixed,"Contrôler surface de référence, DJU, climat et usage; distinguer besoin utile et énergie finale."
+dhw_needs.csv,Besoins ECS,kWh utiles/an; litres ECS à 40°C,SRC-AMORCE-2025;SRC-THBCE-2020,mixed,"Préciser occupants, profil de puisage, températures eau froide et distribution."
+cooling_needs.csv,Besoins froid,kWh utiles/an,SRC-AMORCE-2025;SRC-THBCE-2020,mixed,"Dépend du climat, des apports, des consignes et du taux d’équipement."
+equipment_performance.csv,Performances,%; COP; SCOP; EER; SEER,SRC-AMORCE-2025;SRC-THBCE-2020,reference,Distinguer nominal/saisonnier; documenter conditions d’essai et auxiliaires.
+equipment_lifetime.csv,Durées de vie,années,SRC-AMORCE-2025,reference,Durée conventionnelle distincte de durée observée/garantie.
+energy_prices.csv,Prix historiques,€/kWh; €/MWh; €/an,SRC-AMORCE-2025,historical,Hypothèses historiques 2022-2024; ne pas les présenter comme prix actuels.
+energy_prices_official.csv,Prix observés SDES,€/MWh avec taxes et base explicites,SRC-SDES-PRIX-2025;SRC-SDES-EL-2025;SRC-SDES-GAS-2025;SRC-SDES-H1-2026,observed,"Moyennes observées; conserver PCS/PCI, HT/TTC, segment et période."
+investment_costs.csv,Investissements,€HT; €HT/kW; €HT/m²,SRC-AMORCE-2025,historical,"Dépend du périmètre de travaux, puissance, gamme et date."
+maintenance_costs.csv,Maintenance,%; €/an; €/kW/an,SRC-AMORCE-2025,reference,Séparer P2 exploitation/entretien et P3 gros entretien/renouvellement.
+emissions_factors.csv,Facteurs GES,kgCO2e/unité d’activité,SRC-AMORCE-2025;SRC-ADEME-BASE-EMPREINTE,review_required,Facteurs scope 3 hérités à vérifier; ne pas les exploiter automatiquement.

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Energy price",
+  "type": "object",
+  "required": [
+    "record_id",
+    "energy_carrier",
+    "customer_segment",
+    "geography",
+    "reference_period",
+    "unit",
+    "price_type",
+    "publisher",
+    "source_url"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "energy_carrier": {
+      "type": "string"
+    },
+    "customer_segment": {
+      "type": "string"
+    },
+    "geography": {
+      "type": "string"
+    },
+    "reference_period": {
+      "type": "string"
+    },
+    "value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "unit": {
+      "type": "string"
+    },
+    "price_type": {
+      "type": "string"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    }
+  }
+}

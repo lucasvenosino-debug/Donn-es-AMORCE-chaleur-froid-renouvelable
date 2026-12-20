@@ -1,0 +1,10 @@
+﻿energy,segment,value,unit,price_basis,source,source_year,document_page,notes
+Électricité,résidentiel base 3-36 kVA,0.1887,€/kWh HT,part variable,AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,
+Électricité,résidentiel HP,0.24,€/kWh HT,part variable,AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,
+Électricité,résidentiel HC,0.1513,€/kWh HT,part variable,AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,
+Électricité,accise,0.021,€/kWh,taxe variable,AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,
+Granulés vrac,tous,365,€/tonne HT,prix livré jusqu’à 50 km,AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,
+Fioul domestique,résidentiel livraison 2000-4999 L,0.84,€/L HT,prix hivernal de référence,AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,
+Fioul domestique,tertiaire livraison >=27000 L,0.8,€/L HT,prix hivernal de référence,AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,
+Fioul domestique,TICPE,0.1562,€/L,taxe après TVA,AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,
+Gaz naturel,résidentiel collectif/tertiaire part variable,0.06755,€/kWh HT,"prix repère CRE indiqué dans le document; unité reproduite selon le texte, à vérifier car le PDF imprime €/MWh",AMORCE / Elcimaï; CRE / CEEB / DGEC selon ligne,2022-2024,37-41,"Valeur historique du document, à actualiser. Pour gaz, unité ambiguë dans le PDF : affiché « €/kWh HT » dans le paragraphe mais libellé de la valeur « €/HT/MWh »; validation nécessaire."

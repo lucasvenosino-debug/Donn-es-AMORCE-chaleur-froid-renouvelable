@@ -1,0 +1,23 @@
+﻿technology,segment,service,metric,value,unit,source,source_year,document_page,notes
+Réseau de chaleur urbain,tous,chauffage/ECS,rendement,86,%,AMORCE / Elcimaï,,27-33,
+Réseau de froid urbain,tous,chauffage/ECS,rendement,93,%,AMORCE / Elcimaï,,27-33,
+Poêle à granulés,individuel,chauffage/ECS,rendement,80,%,AMORCE / Elcimaï,,27-33,
+Chaudière granulés,collectif,chauffage/ECS,rendement,80,%,AMORCE / Elcimaï,,27-33,
+Chaudière gaz condensation,individuel chauffage,chauffage/ECS,rendement,82,%,AMORCE / Elcimaï,,27-33,
+Chaudière gaz condensation,individuel ECS,chauffage/ECS,rendement,87,%,AMORCE / Elcimaï,,27-33,
+Chaudière gaz sans condensation,individuel,chauffage/ECS,rendement,75,%,AMORCE / Elcimaï,,27-33,
+Chaudière gaz condensation,collectif chauffage,chauffage/ECS,rendement,80,%,AMORCE / Elcimaï,,27-33,
+Chaudière gaz condensation,collectif ECS,chauffage/ECS,rendement,86,%,AMORCE / Elcimaï,,27-33,
+Chaudière gaz sans condensation,collectif,chauffage/ECS,rendement,73,%,AMORCE / Elcimaï,,27-33,
+Chaudière fioul,individuel,chauffage/ECS,rendement,73,%,AMORCE / Elcimaï,,27-33,
+Chaudière fioul,collectif,chauffage/ECS,rendement,71,%,AMORCE / Elcimaï,,27-33,
+Radiateur électrique,individuel,chauffage/ECS,rendement,100,%,AMORCE / Elcimaï,,27-33,
+Ballon ECS électrique,stockage,chauffage/ECS,rendement,87,%,AMORCE / Elcimaï,,27-33,
+PAC air/air,selon note,chauffage COP,COP/SEER,3,sans unité,AMORCE / Elcimaï,,27-33,Valeurs COP du tableau de la note.
+PAC eau/eau,selon note,chauffage COP,COP/SEER,5,sans unité,AMORCE / Elcimaï,,27-33,Valeurs COP du tableau de la note.
+PAC air/eau,selon note,chauffage COP,COP/SEER,2.3,sans unité,AMORCE / Elcimaï,,27-33,Valeurs COP du tableau de la note.
+PAC absorption,selon note,chauffage COP,COP/SEER,1.5,sans unité,AMORCE / Elcimaï,,27-33,Valeurs COP du tableau de la note.
+PAC air/air,individuel,rafraîchissement SEER,COP/SEER,3.5,sans unité,INIES,,33,
+PAC air/air,collectif,rafraîchissement SEER,COP/SEER,4,sans unité,INIES,,33,
+PAC air/eau,individuel,rafraîchissement SEER,COP/SEER,3.5,sans unité,INIES,,33,
+PAC air/eau,collectif,rafraîchissement SEER,COP/SEER,4.8,sans unité,INIES,,33,

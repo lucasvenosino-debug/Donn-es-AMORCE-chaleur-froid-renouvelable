@@ -1,0 +1,54 @@
+﻿technology,segment,capacity_kw,capacity_unit,value,unit,source,source_year,document_page,notes
+Réseau de chaleur,résidentiel collectif,25,logements,92725,€HT,FEDENE,2022-2024,43,Raccordement 50 m + sous-station; coûts secondaires exclus.
+Réseau de chaleur,résidentiel collectif,42,logements,99303,€HT,FEDENE,2022-2024,43,Raccordement 50 m + sous-station; coûts secondaires exclus.
+Réseau de chaleur,résidentiel collectif,58,logements,107146,€HT,FEDENE,2022-2024,43,Raccordement 50 m + sous-station; coûts secondaires exclus.
+Réseau de chaleur,résidentiel collectif,83,logements,115621,€HT,FEDENE,2022-2024,43,Raccordement 50 m + sous-station; coûts secondaires exclus.
+Réseau de chaleur,résidentiel collectif,125,logements,128398,€HT,FEDENE,2022-2024,43,Raccordement 50 m + sous-station; coûts secondaires exclus.
+Réseau de chaleur,résidentiel collectif,167,logements,143072,€HT,FEDENE,2022-2024,43,Raccordement 50 m + sous-station; coûts secondaires exclus.
+Réseau de chaleur,résidentiel collectif,250,logements,175203,€HT,FEDENE,2022-2024,43,Raccordement 50 m + sous-station; coûts secondaires exclus.
+Réseau de chaleur,résidentiel collectif,333,logements,242400,€HT,FEDENE,2022-2024,43,Raccordement 50 m + sous-station; coûts secondaires exclus.
+Réseau de froid,résidentiel collectif,25,logements,1250542,€HT,FEDENE,2022-2024,44,"La première valeur apparaît comme 1 250 542 €HT dans le PDF; probable anomalie de transcription, à vérifier."
+Réseau de froid,résidentiel collectif,42,logements,129093,€HT,FEDENE,2022-2024,44,"La première valeur apparaît comme 1 250 542 €HT dans le PDF; probable anomalie de transcription, à vérifier."
+Réseau de froid,résidentiel collectif,58,logements,139289,€HT,FEDENE,2022-2024,44,"La première valeur apparaît comme 1 250 542 €HT dans le PDF; probable anomalie de transcription, à vérifier."
+Réseau de froid,résidentiel collectif,83,logements,150307,€HT,FEDENE,2022-2024,44,"La première valeur apparaît comme 1 250 542 €HT dans le PDF; probable anomalie de transcription, à vérifier."
+Réseau de froid,résidentiel collectif,125,logements,166917,€HT,FEDENE,2022-2024,44,"La première valeur apparaît comme 1 250 542 €HT dans le PDF; probable anomalie de transcription, à vérifier."
+Réseau de froid,résidentiel collectif,167,logements,185993,€HT,FEDENE,2022-2024,44,"La première valeur apparaît comme 1 250 542 €HT dans le PDF; probable anomalie de transcription, à vérifier."
+Réseau de froid,résidentiel collectif,250,logements,227763,€HT,FEDENE,2022-2024,44,"La première valeur apparaît comme 1 250 542 €HT dans le PDF; probable anomalie de transcription, à vérifier."
+Réseau de froid,résidentiel collectif,333,logements,263120,€HT,FEDENE,2022-2024,44,"La première valeur apparaît comme 1 250 542 €HT dans le PDF; probable anomalie de transcription, à vérifier."
+Chaudière gaz,collectif,35,kW,4800,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,120,kW,15000,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,200,kW,25000,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,300,kW,37500,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,400,kW,40000,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,500,kW,45000,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,600,kW,52335,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,700,kW,61058,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,800,kW,69780,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,900,kW,78503,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,1000,kW,87225,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,1250,kW,109031,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,1500,kW,130838,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,1750,kW,152644,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière gaz,collectif,2000,kW,174450,€HT,AMORCE / Elcimaï,2022-2024,46-47,Prix équipements; pose non incluse.
+Chaudière fioul,individuel,12,kW,2926,€HT,AMORCE / Elcimaï,2022-2024,47,Estimé à +10 % par rapport à chaudière gaz individuelle.
+Chaudière fioul,individuel,20,kW,3091,€HT,AMORCE / Elcimaï,2022-2024,47,Estimé à +10 % par rapport à chaudière gaz individuelle.
+Chaudière fioul,individuel,25,kW,3212,€HT,AMORCE / Elcimaï,2022-2024,47,Estimé à +10 % par rapport à chaudière gaz individuelle.
+Chaudière fioul,individuel,30,kW,3542,€HT,AMORCE / Elcimaï,2022-2024,47,Estimé à +10 % par rapport à chaudière gaz individuelle.
+Chaudière fioul,individuel,35,kW,3982,€HT,AMORCE / Elcimaï,2022-2024,47,Estimé à +10 % par rapport à chaudière gaz individuelle.
+Poêle à granulés,individuel,,forfait,5600,€HT,Invicta,2022-2024,45,Coût forfaitaire; puissance généralement limitée à environ 12 kW.
+PAC eau/eau,individuel,,kW,1818,€HT/kW,ADEME – prix ENR 2022,2022-2024,48,
+PAC eau/eau,collectif 40-130 kW hors captage,,kW,1323,€HT/kW,ADEME – prix ENR 2022,2022-2024,48,
+PAC eau/eau,collectif 40-130 kW captage,,kW,1377,€HT/kW,ADEME – prix ENR 2022,2022-2024,48,
+PAC eau/eau,collectif 250 kW hors captage,,kW,504,€HT/kW,ADEME – prix ENR 2022,2022-2024,48,
+PAC eau/eau,collectif 250 kW captage,,kW,1121,€HT/kW,ADEME – prix ENR 2022,2022-2024,48,
+PAC air/eau,individuel,,kW,1117,€HT/kW,ADEME – prix ENR 2022,2022-2024,49,
+PAC air/eau,collectif,,kW,1005,€HT/kW,ADEME – prix ENR 2022,2022-2024,49,
+PAC air/air,individuel,,kW,734,€HT/kW,ADEME – prix ENR 2022,2022-2024,49,
+PAC air/air,collectif,,kW,661,€HT/kW,ADEME – prix ENR 2022,2022-2024,49,
+Radiateur électrique,individuel,2,kW/émetteur,550,€HT/kW,Atlantic,2022-2024,49,
+Chauffe-eau électrique accumulation,individuel,50,litres,611,€HT,Thermor,2022-2024,49,
+Chauffe-eau électrique accumulation,individuel,100,litres,706,€HT,Thermor,2022-2024,49,
+Chauffe-eau électrique accumulation,individuel,150,litres,803,€HT,Thermor,2022-2024,49,
+Chauffe-eau électrique accumulation,individuel,200,litres,918,€HT,Thermor,2022-2024,49,
+Solaire thermique,production ECS,,m2,1300,€HT/m2,ADEME – prix ENR 2022,2022-2024,49,"La note retient 60 % de couverture solaire ECS, appoint électrique."
+Tous équipements,pose et mise en place,,ratio,30,% investissement,Elcimaï,2022-2024,50,Hypothèse moyenne ajoutée au coût équipement; peut varier fortement.

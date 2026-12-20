@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Emissions factor",
+  "type": "object",
+  "required": [
+    "factor_id",
+    "scope_category",
+    "technology_or_energy",
+    "value",
+    "unit",
+    "validation_status"
+  ],
+  "properties": {
+    "factor_id": {
+      "type": "string"
+    },
+    "scope_category": {
+      "enum": [
+        "scope_1",
+        "scope_2",
+        "scope_3"
+      ]
+    },
+    "technology_or_energy": {
+      "type": "string"
+    },
+    "value": {
+      "type": "number",
+      "minimum": 0
+    },
+    "unit": {
+      "type": "string"
+    },
+    "validation_status": {
+      "enum": [
+        "validated",
+        "provisional",
+        "legacy_reference_check_against_current_ademe",
+        "review_required"
+      ]
+    }
+  }
+}
